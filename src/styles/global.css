@@ -220,3 +220,15 @@ body {
     transition: none !important;
   }
 }
+
+.room-code {
+  font-size: clamp(2.6rem, 14vw, 3.6rem);
+  font-weight: 900;
+  letter-spacing: 0.25em;
+  padding-left: calc(20px + 0.25em); /* balance trailing letter-spacing */
+}
+
+.join-link {
+  font-weight: 800;
+  word-break: break-all;
+}

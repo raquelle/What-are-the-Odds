@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { normalizeRoomCode, isValidRoomCode } from '../lib/roomCode';
+import { generateRoomCode, normalizeRoomCode, isValidRoomCode } from '../lib/roomCode';
 
 export default function Landing() {
   const navigate = useNavigate();
@@ -20,9 +20,9 @@ export default function Landing() {
         <h1 className="title">Two phones 📱📱</h1>
         <p className="subtitle">Start a new game or hop into your friend's.</p>
 
-        <button className="btn btn-primary btn-big" disabled>
+        <button className="btn btn-primary btn-big" onClick={() => navigate(`/room/${generateRoomCode()}`)}>
           ✨ Start a game
-          <span className="btn-note">Coming soon</span>
+          <span className="btn-note">We'll make you a room code</span>
         </button>
 
         <form className="card join-form" onSubmit={handleJoin}>
