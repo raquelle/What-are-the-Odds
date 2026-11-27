@@ -1,0 +1,37 @@
+[
+  { "id": "silly-001", "category": "silly", "text": "Talk like a pirate for the next 2 minutes." },
+  { "id": "silly-002", "category": "silly", "text": "Do your best chicken impression for 15 seconds." },
+  { "id": "silly-003", "category": "silly", "text": "Speak only in rhymes until your next turn." },
+  { "id": "silly-004", "category": "silly", "text": "Make the silliest face you can and hold it for 10 seconds." },
+  { "id": "silly-005", "category": "silly", "text": "Invent a secret handshake and teach it to the other player." },
+
+  { "id": "singing-001", "category": "singing", "text": "Sing the alphabet backwards." },
+  { "id": "singing-002", "category": "singing", "text": "Sing \"Happy Birthday\" like a dramatic opera star." },
+  { "id": "singing-003", "category": "singing", "text": "Sing your next three sentences instead of saying them." },
+  { "id": "singing-004", "category": "singing", "text": "Make up a 4-line song about the room you're in." },
+  { "id": "singing-005", "category": "singing", "text": "Hum a famous song until the other player guesses it." },
+
+  { "id": "acting-001", "category": "acting", "text": "Act out brushing your teeth in super slow motion." },
+  { "id": "acting-002", "category": "acting", "text": "Narrate the other player like a nature documentary host for 30 seconds." },
+  { "id": "acting-003", "category": "acting", "text": "Act like a robot whose battery is slowly running out." },
+  { "id": "acting-004", "category": "acting", "text": "Do a movie-trailer voice-over about your day so far." },
+  { "id": "acting-005", "category": "acting", "text": "React as dramatically as possible to finding out your toast went cold." },
+
+  { "id": "talking-001", "category": "talking", "text": "Tell your best joke. If nobody laughs, tell another one." },
+  { "id": "talking-002", "category": "talking", "text": "Give a passionate 30-second speech about why socks matter." },
+  { "id": "talking-003", "category": "talking", "text": "Say \"red lorry, yellow lorry\" five times fast." },
+  { "id": "talking-004", "category": "talking", "text": "Explain the plot of your favorite movie in three sentences, badly." },
+  { "id": "talking-005", "category": "talking", "text": "Compliment the other player like a medieval knight." },
+
+  { "id": "food-001", "category": "food", "text": "Describe your dream sandwich like a fancy food critic." },
+  { "id": "food-002", "category": "food", "text": "Host a 30-second cooking show about making the perfect toast." },
+  { "id": "food-003", "category": "food", "text": "Name 10 fruits in 15 seconds." },
+  { "id": "food-004", "category": "food", "text": "Invent a new ice-cream flavor and pitch it like a salesperson." },
+  { "id": "food-005", "category": "food", "text": "Pretend to eat the world's spiciest pepper (no real peppers!)." },
+
+  { "id": "movement-001", "category": "movement", "text": "Do 10 jumping jacks while counting in a silly voice." },
+  { "id": "movement-002", "category": "movement", "text": "Strut across the room like a runway model." },
+  { "id": "movement-003", "category": "movement", "text": "Do an interpretive dance with no music for 20 seconds." },
+  { "id": "movement-004", "category": "movement", "text": "Do the robot dance for 15 seconds." },
+  { "id": "movement-005", "category": "movement", "text": "Walk like a penguin to the other side of the room and back." }
+]

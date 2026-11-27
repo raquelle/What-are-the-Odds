@@ -20,6 +20,15 @@ npm run dev
 
 Open http://localhost:5173. The dev server also prints a **Network** URL (e.g. `http://192.168.1.23:5173`). Open that on your phone while it's on the same Wi-Fi to test on a real device.
 
+### Playing a round on one phone
+
+Go to **One phone**, enter two names, and pick who gets challenged first. Then:
+
+1. **Choose a challenge.** Swipe right (or tap ✅ Choose) to pick it, swipe left (or tap ✋ Skip) to see another.
+2. **Set the odds.** The challenged player picks "1 in N".
+3. **Secret picks.** Pass the phone back and forth for the hidden picks: challenger first, then challenged.
+4. **Reveal.** Both numbers flip at once. Matching numbers mean the challenge is on!
+
 ## Scripts
 
 | Command              | What it does                         |
@@ -53,6 +62,9 @@ src/
   App.tsx            routes
   components/        shared UI (layout, and later cards, pickers, reveal…)
   pages/             one component per route
-  lib/               pure TypeScript logic + Vitest tests
+  components/game/   shared round screens (deck, odds picker, secret pick, reveal…)
+  game/              pure game logic: state machine, validation, shuffle (+ tests)
+  data/              built-in challenges
+  lib/               small helpers (formatting, room codes, haptics)
   styles/global.css  theme and base styles
 ```
