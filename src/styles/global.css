@@ -1,0 +1,222 @@
+:root {
+  --bg-1: #2b1055;
+  --bg-2: #7597de;
+  --ink: #1d1233;
+  --ink-soft: #5a4d73;
+  --paper: #fffaf2;
+  --primary: #ff5e7e;
+  --primary-ink: #ffffff;
+  --secondary: #ffd166;
+  --secondary-ink: #1d1233;
+  --accent: #06d6a0;
+  --focus: #00e5ff;
+  --radius: 22px;
+  --shadow: 0 6px 0 rgba(0, 0, 0, 0.18), 0 12px 24px rgba(0, 0, 0, 0.18);
+  --tap: 56px;
+
+  font-family: ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: linear-gradient(160deg, var(--bg-1) 0%, #5b2a86 45%, var(--bg-2) 100%) fixed;
+}
+
+.app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+.app-header {
+  padding: 14px 20px;
+  text-align: center;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 8px 20px 32px;
+}
+
+.screen {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+  text-align: center;
+  color: #fff;
+}
+
+.hero {
+  font-size: 4.5rem;
+  line-height: 1;
+  margin-top: 12px;
+  animation: bob 2.4s ease-in-out infinite;
+}
+
+@keyframes bob {
+  50% { transform: translateY(-8px) rotate(-6deg); }
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.8rem, 8vw, 2.4rem);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  opacity: 0.92;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: var(--radius);
+  min-height: var(--tap);
+  padding: 14px 20px;
+  font: inherit;
+  font-weight: 800;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.2s;
+  touch-action: manipulation;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+}
+
+.btn:focus-visible,
+.input:focus-visible,
+.logo:focus-visible {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-ink);
+  box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+  background: var(--secondary);
+  color: var(--secondary-ink);
+  box-shadow: var(--shadow);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.btn-big {
+  min-height: 112px;
+  font-size: 1.4rem;
+}
+
+.btn-emoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.btn-note {
+  font-size: 0.9rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+/* ---------- Cards & forms ---------- */
+.card {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.join-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.label {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.input {
+  width: 100%;
+  min-height: var(--tap);
+  border-radius: 16px;
+  border: 3px solid #d8cfe8;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 1.25rem;
+  color: var(--ink);
+  background: #fff;
+}
+
+.input-code {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
